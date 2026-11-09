@@ -54,3 +54,6 @@ artifacts/legacy_midterm/e3_test_predictions.csv
 
 # Kaggle upload bundle contains the processed SentiMix split
 dist/
+
+# The end-term deck is part of the deliverable (the midterm deck stays local)
+!presentation/*.pptx
